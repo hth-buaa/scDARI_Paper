@@ -1,0 +1,5 @@
+group,mean_rank,ranks
+TF_expr,1.75,"2,2,1,2"
+dynamics,1.75,"1,1,4,1"
+iGRN,2.75,"3,3,2,3"
+TG_expr,3.75,"4,4,3,4"

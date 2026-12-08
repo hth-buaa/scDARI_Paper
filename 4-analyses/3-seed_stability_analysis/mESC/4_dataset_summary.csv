@@ -1,0 +1,2 @@
+dataset,n_regulon,jaccard_median,jaccard_min,jaccard_q1,jaccard_q3,binary_stable_regulon_frac,theta_p_sd_median,seed_vs_error_ratio_median,theta_difference_sd_median,edge_count_mean,edge_count_sd,n_disagreement_edge
+mESC,397,0.997481108312343,0.992443324937028,0.997481108312343,1,0.98992443324937,0.0228758189179235,1.18600141826725,0.0221604372747507,396.6,0.699205898780101,4

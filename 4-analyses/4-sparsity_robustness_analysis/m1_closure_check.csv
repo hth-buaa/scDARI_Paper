@@ -1,0 +1,57 @@
+dataset,kind,from,to,is_subset,n_out_of_support
+hEPG,edge,S1_iGRN_all,S2_iGRN_prior,TRUE,0
+hEPG,edge,S2_iGRN_prior,S3_branch_iGRN,TRUE,0
+hEPG,edge,S3_branch_iGRN,S4_select_best,TRUE,0
+hEPG,edge,S4_select_best,S5_filter_GRN,TRUE,0
+hEPG,edge,S5_filter_GRN,S6_final_GRN,TRUE,0
+hEPG,edge,S3_branch_iGRN,training_set(side branch),TRUE,0
+hEPG,edge,S2_iGRN_prior,S6_final_GRN(closure),TRUE,0
+hEPG,TF,T1_anchor_TF,T2_pseudotime,TRUE,0
+hEPG,TF,T2_pseudotime,T3_iGRN_all,TRUE,0
+hEPG,TF,T3_iGRN_all,T4_iGRN_prior,TRUE,0
+hEPG,TF,T4_iGRN_prior,T5_branch_iGRN,TRUE,0
+hEPG,TF,T5_branch_iGRN,T6_training,TRUE,0
+hEPG,TF,T6_training,T7_filtered,TRUE,0
+hEPG,TF,T7_filtered,T8_final,TRUE,0
+hESC,edge,S1_iGRN_all,S2_iGRN_prior,TRUE,0
+hESC,edge,S2_iGRN_prior,S3_branch_iGRN,TRUE,0
+hESC,edge,S3_branch_iGRN,S4_select_best,TRUE,0
+hESC,edge,S4_select_best,S5_filter_GRN,TRUE,0
+hESC,edge,S5_filter_GRN,S6_final_GRN,TRUE,0
+hESC,edge,S3_branch_iGRN,training_set(side branch),TRUE,0
+hESC,edge,S2_iGRN_prior,S6_final_GRN(closure),TRUE,0
+hESC,TF,T1_anchor_TF,T2_pseudotime,TRUE,0
+hESC,TF,T2_pseudotime,T3_iGRN_all,TRUE,0
+hESC,TF,T3_iGRN_all,T4_iGRN_prior,TRUE,0
+hESC,TF,T4_iGRN_prior,T5_branch_iGRN,TRUE,0
+hESC,TF,T5_branch_iGRN,T6_training,TRUE,0
+hESC,TF,T6_training,T7_filtered,TRUE,0
+hESC,TF,T7_filtered,T8_final,TRUE,0
+mDC,edge,S1_iGRN_all,S2_iGRN_prior,TRUE,0
+mDC,edge,S2_iGRN_prior,S3_branch_iGRN,TRUE,0
+mDC,edge,S3_branch_iGRN,S4_select_best,TRUE,0
+mDC,edge,S4_select_best,S5_filter_GRN,TRUE,0
+mDC,edge,S5_filter_GRN,S6_final_GRN,TRUE,0
+mDC,edge,S3_branch_iGRN,training_set(side branch),TRUE,0
+mDC,edge,S2_iGRN_prior,S6_final_GRN(closure),TRUE,0
+mDC,TF,T1_anchor_TF,T2_pseudotime,TRUE,0
+mDC,TF,T2_pseudotime,T3_iGRN_all,TRUE,0
+mDC,TF,T3_iGRN_all,T4_iGRN_prior,TRUE,0
+mDC,TF,T4_iGRN_prior,T5_branch_iGRN,TRUE,0
+mDC,TF,T5_branch_iGRN,T6_training,TRUE,0
+mDC,TF,T6_training,T7_filtered,TRUE,0
+mDC,TF,T7_filtered,T8_final,TRUE,0
+mESC,edge,S1_iGRN_all,S2_iGRN_prior,TRUE,0
+mESC,edge,S2_iGRN_prior,S3_branch_iGRN,TRUE,0
+mESC,edge,S3_branch_iGRN,S4_select_best,TRUE,0
+mESC,edge,S4_select_best,S5_filter_GRN,TRUE,0
+mESC,edge,S5_filter_GRN,S6_final_GRN,TRUE,0
+mESC,edge,S3_branch_iGRN,training_set(side branch),TRUE,0
+mESC,edge,S2_iGRN_prior,S6_final_GRN(closure),TRUE,0
+mESC,TF,T1_anchor_TF,T2_pseudotime,TRUE,0
+mESC,TF,T2_pseudotime,T3_iGRN_all,TRUE,0
+mESC,TF,T3_iGRN_all,T4_iGRN_prior,TRUE,0
+mESC,TF,T4_iGRN_prior,T5_branch_iGRN,TRUE,0
+mESC,TF,T5_branch_iGRN,T6_training,TRUE,0
+mESC,TF,T6_training,T7_filtered,TRUE,0
+mESC,TF,T7_filtered,T8_final,TRUE,0

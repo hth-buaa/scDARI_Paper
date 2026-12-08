@@ -1,0 +1,6 @@
+case_id,passed,detail
+all-zero matrix,TRUE,n_group=0
+100% masked,TRUE,n_group=0
+n_min exceeds n_cell,TRUE,"n_group=0, n_min=121"
+empty candidate set,TRUE,"n_edge=0, train_rows=0"
+one all-zero gene,TRUE,n_group=0

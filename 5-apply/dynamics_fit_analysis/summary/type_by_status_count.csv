@@ -1,0 +1,17 @@
+equilibrium_type,continuous_status,count,pct,class,is_node,status_lab,lab_x,y_mid
+stable focus,converged,627,7.24520452969725,Focus - converged,FALSE,"stable focus
+converged",1.15,8340.5
+stable node,converged,0,0,Node - converged,FALSE,"stable node
+converged",1.15,3933
+stable focus,to_boundary,1147,13.2539865957939,Focus - to boundary,FALSE,"stable focus
+to boundary",1.15,7453.5
+stable node,to_boundary,20,0.231107002542177,Node - to boundary,FALSE,"stable node
+to boundary",1.15,3923
+stable focus,slow,0,0,Focus - slow,FALSE,"stable focus
+slow",1.15,6880
+stable node,slow,0,0,Node - slow,FALSE,"stable node
+slow",1.15,3913
+stable focus,extreme,2947,34.0536168245898,Focus - extreme,FALSE,"stable focus
+extreme",1.15,5406.5
+stable node,extreme,3913,45.2160850473769,Node - extreme,FALSE,"stable node
+extreme",1.15,1956.5

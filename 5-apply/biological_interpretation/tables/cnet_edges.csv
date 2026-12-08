@@ -1,0 +1,98 @@
+pathway,gene
+Hallmark: HALLMARK_TNFA_SIGNALING_VIA_NFKB,IRF1
+Hallmark: HALLMARK_TNFA_SIGNALING_VIA_NFKB,CEBPB
+Hallmark: HALLMARK_TNFA_SIGNALING_VIA_NFKB,NFKB1
+Hallmark: HALLMARK_TNFA_SIGNALING_VIA_NFKB,JUN
+Hallmark: HALLMARK_TNFA_SIGNALING_VIA_NFKB,FOS
+Hallmark: HALLMARK_TNFA_SIGNALING_VIA_NFKB,ATF3
+Hallmark: HALLMARK_TNFA_SIGNALING_VIA_NFKB,HES1
+Hallmark: HALLMARK_TNFA_SIGNALING_VIA_NFKB,KLF4
+Hallmark: HALLMARK_TNFA_SIGNALING_VIA_NFKB,FOSB
+Hallmark: HALLMARK_TNFA_SIGNALING_VIA_NFKB,BCL6
+Hallmark: HALLMARK_MYC_TARGETS_V1,NPM1
+Hallmark: HALLMARK_MYC_TARGETS_V1,DDX21
+Hallmark: HALLMARK_MYC_TARGETS_V1,XRCC6
+Hallmark: HALLMARK_MYC_TARGETS_V1,HDGF
+Hallmark: HALLMARK_MYC_TARGETS_V1,SSB
+Hallmark: HALLMARK_MYC_TARGETS_V1,TXNL4A
+Hallmark: HALLMARK_MYC_TARGETS_V1,PSMD3
+Hallmark: HALLMARK_UV_RESPONSE_DN,NIPBL
+Hallmark: HALLMARK_UV_RESPONSE_DN,NFKB1
+Hallmark: HALLMARK_UV_RESPONSE_DN,ATRX
+Hallmark: HALLMARK_UV_RESPONSE_DN,YTHDC1
+Hallmark: HALLMARK_UV_RESPONSE_DN,DYRK1A
+Hallmark: HALLMARK_UV_RESPONSE_DN,PIK3R3
+KEGG: PD-L1 expression and PD-1 checkpoint pathway in cancer,NFATC3
+KEGG: PD-L1 expression and PD-1 checkpoint pathway in cancer,NFKB1
+KEGG: PD-L1 expression and PD-1 checkpoint pathway in cancer,JUN
+KEGG: PD-L1 expression and PD-1 checkpoint pathway in cancer,FOS
+KEGG: PD-L1 expression and PD-1 checkpoint pathway in cancer,PIK3R3
+Reactome: Transcriptional Regulation by TP53,NPM1
+Reactome: Transcriptional Regulation by TP53,CHD4
+Reactome: Transcriptional Regulation by TP53,SUPT16H
+Reactome: Transcriptional Regulation by TP53,MEAF6
+Reactome: Transcriptional Regulation by TP53,JUN
+Reactome: Transcriptional Regulation by TP53,POLR2C
+Reactome: Transcriptional Regulation by TP53,FOS
+Reactome: Transcriptional Regulation by TP53,PPP2R1A
+Reactome: Transcriptional Regulation by TP53,BCL6
+GO: viral process,CHD1
+GO: viral process,BANF1
+GO: viral process,CSDE1
+GO: viral process,CD74
+GO: viral process,HMGB1
+GO: viral process,GTF2B
+GO: viral process,NFIA
+GO: viral process,JUN
+GO: viral process,HSPA1A
+GO: viral process,HEXIM1
+GO: viral process,SNX3
+GO: viral process,SSB
+KEGG: TNF signaling pathway,IRF1
+KEGG: TNF signaling pathway,CEBPB
+KEGG: TNF signaling pathway,NFKB1
+KEGG: TNF signaling pathway,JUN
+KEGG: TNF signaling pathway,FOS
+KEGG: TNF signaling pathway,PIK3R3
+GO: lymphocyte differentiation,IRF1
+GO: lymphocyte differentiation,NFATC3
+GO: lymphocyte differentiation,CD74
+GO: lymphocyte differentiation,HMGB1
+GO: lymphocyte differentiation,ZFP36L2
+GO: lymphocyte differentiation,IRF2BP2
+GO: lymphocyte differentiation,XRCC6
+GO: lymphocyte differentiation,BRD2
+GO: lymphocyte differentiation,YY1
+GO: lymphocyte differentiation,PBX1
+GO: lymphocyte differentiation,KMT2A
+GO: lymphocyte differentiation,CTNNB1
+GO: lymphocyte differentiation,BCL6
+GO: lymphocyte differentiation,RORA
+GO: lymphocyte differentiation,PIK3R3
+GO: glandular epithelial cell differentiation,YAP1
+GO: glandular epithelial cell differentiation,HES1
+GO: glandular epithelial cell differentiation,KLF4
+GO: glandular epithelial cell differentiation,GATA6
+GO: glandular epithelial cell differentiation,CTNNB1
+GO: somatic stem cell population maintenance,NIPBL
+GO: somatic stem cell population maintenance,ZFP36L2
+GO: somatic stem cell population maintenance,YAP1
+GO: somatic stem cell population maintenance,HES1
+GO: somatic stem cell population maintenance,KLF4
+GO: negative regulation of cell cycle,NPM1
+GO: negative regulation of cell cycle,ZFP36L2
+GO: negative regulation of cell cycle,SMARCA5
+GO: negative regulation of cell cycle,SIRT1
+GO: negative regulation of cell cycle,ATRX
+GO: negative regulation of cell cycle,RAD21
+GO: negative regulation of cell cycle,KLF4
+GO: negative regulation of cell cycle,CTNNB1
+GO: negative regulation of cell cycle,BCL6
+GO: negative regulation of cell cycle,BAZ1B
+GO: negative regulation of cell cycle,TSC22D2
+KEGG: Cellular senescence,NFATC3
+KEGG: Cellular senescence,ZFP36L2
+KEGG: Cellular senescence,NFKB1
+KEGG: Cellular senescence,SIRT1
+KEGG: Cellular senescence,PIK3R3
+KEGG: Cellular senescence,CALM3
