@@ -2,7 +2,7 @@
 
 1. R package is in https://github.com/hth-buaa/scDARI.
 2. Specific Guidelines is in https://github.com/hth-buaa/scDARI/blob/main/scDARI_guide_line.R or https://github.com/hth-buaa/scDARI/blob/main/scDARI_guide_line.txt.
-3. Experiment results and codes of the scDERI paper are in https://github.com/hth-buaa/scDERI_paper_code.
+3. All codes and some experiment results of the scDEAI paper are in https://github.com/hth-buaa/scDARI_paper.
 4. The BEELINE data (scRNA-seq data, reference networks, and TF lists) from Zenodo is available in https://zenodo.org/records/19009603/files/BEELINE-Networks.zip?download=1.
 5. The LUAD dataset from GEO is available in https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM10173nnn/GSM10173944/suppl/.
 6. TCGA LUAD data  from UCSC Xena is available in https://gdc.xenahubs.net/download/TCGA-LUAD.star_tpm.tsv.gz, https://gdc.xenahubs.net/download/TCGA-LUAD.clinical.tsv.gz, and https://gdc.xenahubs.net/download/TCGA-LUAD.survival.tsv.gz.
